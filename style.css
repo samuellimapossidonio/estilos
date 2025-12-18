@@ -1,0 +1,28 @@
+header {
+    border: 1px solid black;
+    height: 30px;
+    margin-bottom:10px;
+    width: 200px;
+}
+
+main {
+    border: 1px solid black;
+    margin-bottom: 10px;
+    width: 400px;
+}
+
+footer {
+    border: 1px solid black;
+    height: 30px;
+    width: 200px;
+}
+
+div {
+    border: 1px solid rgb(111, 0, 255);
+    margin-bottom: 25px;
+    width: 300px;
+}
+    
+section {
+    border: 1px solid rgb(238, 127, 0);
+}

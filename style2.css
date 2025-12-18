@@ -1,0 +1,16 @@
+div {
+    display: flex;
+    height: 1000px;
+    align-items: end;
+    justify-content: center;
+
+
+}
+
+.caixa {
+     border: 5px solid rgb(10, 236, 67);
+     height:100px ;
+     width:100px ;
+   
+     
+}
